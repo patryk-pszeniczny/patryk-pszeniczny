@@ -29,7 +29,7 @@
 </sub>
 </div>
 <p align="center">
-  <a href="https://www.bitbridge.pl">Website</a>
+  <a href="https://bitbridge.pl">Website</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/patryk-pszeniczny?tab=repositories">Repositories</a>
   &nbsp;·&nbsp;
