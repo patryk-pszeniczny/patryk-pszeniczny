@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS" />
 </p>
 
-I'm Patryk, a backend engineer based in Poland. I work on automotive software, from parts catalogs and vehicle data to the systems behind EV chargers. I also run [RentDG](https://rentdg.pl/), an equipment rental business.
+I'm Patryk, a backend engineer based in Poland. I build backend services and APIs, with a focus on automotive software and EV charging. I also run [RentDG](https://rentdg.pl/), an equipment rental business.
 
 I built the booking system. If it double-books a generator, **I have to make that phone call.**
 
@@ -104,7 +104,9 @@ I'm building tools to turn a product photo into room scenes and marketplace imag
 <tr>
 <td width="50%" valign="top">
 
-### FortiShare
+<a href="https://fortishare.pl/"><img width="100%" src="https://fortishare.pl/assets/navigation/products-secure-transfer.jpg" alt="FortiShare secure file transfer between rooms" /></a>
+
+### [FortiShare](https://fortishare.pl/)
 
 **My engineering thesis**
 
@@ -112,16 +114,23 @@ I'm building a file-sharing app with temporary rooms. A worker scans files in th
 
 `.NET` `SQL Server` `RabbitMQ` `React`
 
+[Explore FortiShare →](https://fortishare.pl/)
+
 </td>
 <td width="50%" valign="top">
 
-### Charge<wbr>Trace
+<!-- Photo by Marek Studzinski on Unsplash · https://unsplash.com/photos/yDp14P9UQVw -->
+<a href="https://chargetrace.app/"><img width="100%" src="https://images.unsplash.com/photo-1696835307664-bac3f44ff9a5?w=1200&amp;h=750&amp;fit=crop&amp;fm=jpg&amp;q=85" alt="ChargeTrace · Electric vehicle plugged in to charge, photo by Marek Studzinski on Unsplash" /></a>
+
+### [Charge<wbr>Trace](https://chargetrace.app/)
 
 **OCPP log analysis**
 
-I use start and stop messages to reconstruct a session. The challenge is spotting a meaningful status change in a stream of repeated notifications.
+I use start and stop messages to reconstruct a session and flag changes hidden in repeated notifications.
 
 `OCPP 1.6` `Session logs` `Rules`
+
+[Explore ChargeTrace →](https://chargetrace.app/)
 
 </td>
 </tr>
@@ -131,45 +140,45 @@ I use start and stop messages to reconstruct a session. The challenge is spottin
 
 ## <img src="https://img.shields.io/badge/02-1558D6?style=for-the-badge" alt="02" height="24" align="absmiddle" /> &nbsp;Automotive data
 
-**How many BMW X5s are on the road in this region?** I work on the software behind questions like this, from importing the source data to building the filters people use to explore it.
+I work on backend services and web apps in the automotive industry. A question I like to ask when two systems exchange data is **“Does this number mean the same thing on both sides?”**
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Parts catalogs
+### Backend & APIs
 
-`PIM` `Product mapping` `Imports`
+`Data modeling` `Validation` `Testing`
 
-I build .NET imports for a product information management (PIM) system that brings supplier data into one catalog.
+I like to make the meaning of a value clear at the API boundary.
 
-- Match source identifiers to products
-- Apply mapping and exclusion rules
-- Trace an imported record back to its source
+- Keep values and units together
+- Treat zero and missing data separately
+- Test unit changes at the limits
 
 </td>
 <td width="50%" valign="top">
 
-### Vehicle populations
+### Web apps
 
-`VIO` `Reporting` `React`
+`UI design` `Forms` `Error handling`
 
-I build React views for *vehicles in operation* (VIO) reports that show how the mix of cars varies across markets.
+I want the person reading a value to know what it means and when to trust it.
 
-- Filter by make, model, year and fuel
-- Drill down by region or postal area
-- Distinguish estimates from source figures
+- Display units next to values
+- Make missing readings visible
+- Explain how to fix invalid input
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><strong>Why two correct reports can disagree</strong></summary>
+<summary><strong>Did the odometer go backwards?</strong> · A fictional debugging exercise</summary>
 
-Imagine a region with 1,000 registered cars. Only 940 records include a postal area. A regional report can show all 1,000 while a map grouped by postal area accounts for 940.
+A car has two readings, recorded a day apart. The first is `100,000 km`. The second is `62,200 mi`. A dashboard flags a rollback.
 
-I'd group those 60 records under *unknown postal area* and make the coverage visible alongside the total.
+The second reading converts to roughly **100,101 km**. The car has travelled about 101 km. I'd compare the readings in one unit and keep the original values for display.
 
 </details>
 
@@ -177,7 +186,7 @@ I'd group those 60 records under *unknown postal area* and make the coverage vis
 
 ## <img src="https://img.shields.io/badge/03-1558D6?style=for-the-badge" alt="03" height="24" align="absmiddle" /> &nbsp;EV charging & eMobility
 
-Before moving into automotive data, I worked on charging station management systems (CSMS), a driver app and roaming integrations. When a charging session failed to start, I could follow the driver's tap from the app to the messages exchanged with the charger.
+What happens between tapping **Start** in a driver app and the car drawing power? I'm interested in how a charging station, a charging station management system (CSMS) and a mobility provider coordinate that session.
 
 <p>
   <img src="https://img.shields.io/badge/OCPP%201.6%20%2F%202.x-1558D6?style=for-the-badge" alt="OCPP 1.6 / 2.x" />
@@ -216,7 +225,7 @@ Before moving into automotive data, I worked on charging station management syst
 
 ### Roaming across networks
 
-A driver can use a mobility provider's app at a station run by another operator. My work on roaming covered the data those two parties exchange.
+A driver can use a mobility provider's app at a station run by another operator. Here’s what those two parties typically exchange.
 
 - **Before charging** · Publish locations, connector details and availability.
 - **At the station** · Check the driver's token and route the authorization request.
@@ -269,7 +278,7 @@ When several agents are running, the one I need to find is the one waiting for m
 
 ### How much time does a coding agent really save?
 
-My team and I experiment with AI across the software development cycle. A fast first draft is easy to measure. I also want to count the time spent clarifying requirements, reviewing the diff and fixing regressions.
+I experiment with coding agents on my own projects. A fast first draft is easy to measure. I also want to count the time spent clarifying requirements, reviewing the diff and fixing regressions.
 
 <table>
 <tr>
