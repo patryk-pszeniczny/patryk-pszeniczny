@@ -1,4 +1,4 @@
-<p align="center"><a name="start"></a><img src="https://capsule-render.vercel.app/api?type=checkered&amp;color=0.0:081225,66.0:172943,66.1:203A63,71.0:20395E,71.1:0F1B2F,73.0:0F1E34,73.1:1645AB,81.0:124AD4,81.1:0F1A2F,83.0:111E35,83.1:1673F9,94.0:187BF9,94.1:23D4FA,100.0:40DDF9&amp;height=198&amp;text=Patryk%20Pszeniczny&amp;fontSize=50&amp;fontAlign=33&amp;fontAlignY=43&amp;fontColor=F8FAFC&amp;desc=BACKEND%20ENGINEER%20%C2%B7%20AUTOMOTIVE%20%C2%B7%20EV%20CHARGING&amp;descSize=16&amp;descAlign=33&amp;descAlignY=67" alt="Patryk Pszeniczny — Backend Engineer · Automotive · EV Charging" width="100%" /></p>
+<p align="center"><a name="start"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" /><img src="assets/header-light.svg" alt="Patryk Pszeniczny — Backend Engineer · Automotive · EV Charging" width="100%" /></picture></p>
 
 <p align="center">
   <strong>
